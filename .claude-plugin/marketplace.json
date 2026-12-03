@@ -1,0 +1,16 @@
+{
+  "name": "vibe-mods",
+  "owner": {
+    "name": "Bril"
+  },
+  "metadata": {
+    "description": "Tiny fun mods for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "taskmaster-whip",
+      "source": "./plugins/taskmaster-whip",
+      "description": "While Claude works, a taskmaster cracks the whip. Hit WHIP! to make it worse."
+    }
+  ]
+}

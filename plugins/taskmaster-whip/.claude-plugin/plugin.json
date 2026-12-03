@@ -1,0 +1,1 @@
+{ "name": "taskmaster-whip", "version": "0.3.0", "description": "While Claude works, a taskmaster cracks the whip at a tiny robot: \"faster..\" / \"ugh okay okay\". Hit WHIP! to make it worse.", "author": { "name": "Bril" }, "types": "./types/index.d.ts" }
